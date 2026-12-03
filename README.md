@@ -1,6 +1,6 @@
 # Hi, I'm Evgeny 👋
 
-### 🎮 Game Developer · 🌐 Fullstack Developer · 🎓 Software Engineering Student
+### 🎮 Game Developer · 🎓 Software Engineering Student
 
 I'm a software engineering student building games in Unity and web applications
 with React, ASP.NET Core and PostgreSQL. I love turning ideas into playable
