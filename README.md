@@ -43,5 +43,5 @@ prototypes and shipping full-stack projects end-to-end.
 ### 📫 Contact
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Evgencik17)
-[![Email](zenasabanov@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zenasabanov1@gmail.com)
 [![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://evgeness.itch.io)
